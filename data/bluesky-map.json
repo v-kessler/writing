@@ -18,5 +18,9 @@
   "use-the-pull-dont-fall-in": {
     "uri": "at://did:plc:34vxp6umpkcw2ia6iveo4mm4/app.bsky.feed.post/3n5prxg7as32r",
     "cid": "bafyreiaduz3hwkdor7uv4zsuwuyycb3vunry2nksx6nx6qj2k6ncpizno4"
+  },
+  "who-has-the-last-word": {
+    "uri": "at://did:plc:34vxp6umpkcw2ia6iveo4mm4/app.bsky.feed.post/3n64qywqqu42y",
+    "cid": "bafyreihipy3wwqgrvw2sstafpernftdc5el3droedr2cungiqggdsrxftq"
   }
 }
